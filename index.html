@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>항공 안전 사고 대처법 퀴즈</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✈️ 항공 안전 사고 대처법 퀴즈</h1>
+            <p>비행 중 발생할 수 있는 다양한 사고 상황에 대한 올바른 대처법을 배워보세요!</p>
+        </header>
+
+        <div id="quiz-container">
+            <div id="start-screen" class="screen active">
+                <h2>퀴즈 시작하기</h2>
+                <p>항공기 탑승 시 발생할 수 있는 비상상황에 대한 지식을 테스트해보세요.</p>
+                <button id="start-btn" class="btn-primary">퀴즈 시작</button>
+            </div>
+
+            <div id="quiz-screen" class="screen">
+                <div class="quiz-header">
+                    <div class="progress-bar">
+                        <div id="progress" class="progress-fill"></div>
+                    </div>
+                    <div id="question-counter"></div>
+                </div>
+
+                <div class="question-container">
+                    <h3 id="question-text"></h3>
+                    <div id="answers-container"></div>
+                </div>
+
+                <div class="quiz-footer">
+                    <button id="next-btn" class="btn-primary" style="display: none;">다음 문제</button>
+                </div>
+            </div>
+
+            <div id="result-screen" class="screen">
+                <h2>퀴즈 완료!</h2>
+                <div id="score-display"></div>
+                <div id="feedback"></div>
+                <button id="restart-btn" class="btn-primary">다시 시작</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
